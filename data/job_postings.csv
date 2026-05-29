@@ -1,0 +1,32 @@
+job_id,job_title,company,industry,experience_level,min_salary,max_salary,skills,bi_tool,source
+1,Data Analyst,Acorn Metrics,Fintech,Junior,65000,85000,"SQL;Excel;Tableau;Data Cleaning",Tableau,LinkedIn
+2,Reporting Analyst,HealthFirst Analytics,Healthcare,Junior,60000,78000,"SQL;Excel;Power BI;Reporting",Power BI,Indeed
+3,Business Intelligence Analyst,RetailGrid,E-commerce,Mid,85000,110000,"SQL;Power BI;Data Modeling;DAX",Power BI,LinkedIn
+4,Product Data Analyst,LaunchWave,SaaS,Mid,95000,125000,"SQL;Python;Tableau;Product Metrics",Tableau,Wellfound
+5,Senior Data Analyst,SecureCloud,Cybersecurity,Senior,115000,155000,"SQL;Python;Looker;Experiment Analysis",Looker,Wellfound
+6,Marketing Data Analyst,MarketLoop,Marketing,Mid,80000,105000,"SQL;Excel;Tableau;Campaign Analysis",Tableau,Built In
+7,Healthcare Data Analyst,CareBridge,Healthcare,Mid,78000,102000,"SQL;Excel;Power BI;Healthcare Claims",Power BI,LinkedIn
+8,Operations Analyst,ShipSmart,Logistics,Junior,62000,82000,"Excel;SQL;Power BI;KPI Reporting",Power BI,Indeed
+9,Financial Data Analyst,NorthStar Capital,Finance,Mid,90000,118000,"SQL;Excel;Power BI;Financial Reporting",Power BI,LinkedIn
+10,Data Analyst II,CloudCart,E-commerce,Mid,88000,115000,"SQL;Python;Tableau;Customer Analytics",Tableau,Wellfound
+11,People Data Analyst,TalentWorks,HR Tech,Mid,82000,108000,"SQL;Excel;Looker;People Analytics",Looker,LinkedIn
+12,Junior Data Analyst,BrightPath Education,Education,Junior,55000,72000,"Excel;SQL;Reporting;Data Cleaning",None,Indeed
+13,Revenue Data Analyst,SaaSFlow,SaaS,Mid,92000,122000,"SQL;Looker;Python;Revenue Metrics",Looker,Wellfound
+14,Senior BI Analyst,MedCore Systems,Healthcare,Senior,105000,140000,"SQL;Power BI;DAX;Data Modeling",Power BI,LinkedIn
+15,Product Analyst,GamePulse,Gaming,Mid,90000,120000,"SQL;Python;Experiment Analysis;Tableau",Tableau,Wellfound
+16,Data Quality Analyst,DataTrust,Technology,Junior,64000,83000,"SQL;Excel;Data Validation;Documentation",None,LinkedIn
+17,Risk Data Analyst,Lendwise,Fintech,Mid,95000,130000,"SQL;Python;Excel;Risk Analysis",None,LinkedIn
+18,Customer Insights Analyst,ShopSphere,E-commerce,Mid,83000,109000,"SQL;Tableau;Customer Segmentation;Excel",Tableau,Built In
+19,Senior Product Analyst,AppSignal,SaaS,Senior,120000,165000,"SQL;Python;Looker;Product Metrics",Looker,Wellfound
+20,Clinical Reporting Analyst,VitalPath,Healthcare,Junior,68000,88000,"SQL;Excel;Power BI;Reporting",Power BI,Indeed
+21,Data Analyst,GreenGrid Energy,Energy,Mid,85000,112000,"SQL;Excel;Power BI;Operations Metrics",Power BI,LinkedIn
+22,Sales Operations Analyst,PipelineIQ,SaaS,Junior,70000,90000,"Excel;SQL;Salesforce;Dashboarding",None,LinkedIn
+23,Senior Data Analyst,PayForge,Fintech,Senior,125000,170000,"SQL;Python;Tableau;Financial Modeling",Tableau,Wellfound
+24,Supply Chain Analyst,FreshRoute,Logistics,Mid,78000,103000,"SQL;Excel;Power BI;Forecasting",Power BI,Indeed
+25,Business Data Analyst,PolicyWorks,Government Tech,Mid,88000,115000,"SQL;Tableau;Policy Analysis;Reporting",Tableau,LinkedIn
+26,Web Data Analyst,AdNorth,Marketing,Junior,66000,86000,"SQL;Excel;Google Analytics;Dashboarding",None,Built In
+27,Analytics Engineer,MetricHouse,SaaS,Senior,130000,175000,"SQL;Python;dbt;Looker",Looker,Wellfound
+28,Data Analyst,HomeHealth Plus,Healthcare,Mid,82000,106000,"SQL;Power BI;Excel;Healthcare Operations",Power BI,LinkedIn
+29,Marketplace Data Analyst,LocalCart,E-commerce,Mid,87000,116000,"SQL;Python;Tableau;Marketplace Metrics",Tableau,Wellfound
+30,BI Reporting Analyst,InsureRight,Insurance,Mid,84000,110000,"SQL;Power BI;Excel;Executive Reporting",Power BI,LinkedIn
+
